@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this research concept using the following metadata."
+title: "Management Decision Engineering: From Human Management Expertise to AI and Robotic Autonomous Operations"
+authors:
+  - family-names: "HAIJIANGHE"
+version: 0.1.0
+license: CC-BY-4.0
+abstract: "Open research concept."
+preferred-citation:
+  type: generic
+  title: "Management Decision Engineering: From Human Management Expertise to AI and Robotic Autonomous Operations"
+  authors:
+    - family-names: "HAIJIANGHE"
+  version: 0.1.0
